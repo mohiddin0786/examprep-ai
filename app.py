@@ -44,4 +44,3 @@ if uploaded_files:
             st.write("Metadata:")
 
             st.write(pages[0]["metadata"])
-
